@@ -23,7 +23,7 @@ In September 2024 I succesfully defended my thesis titled : "The Complexity of B
 - **CSL 2026** - [Minimal DFAs Witnessing Language Inequivalence](https://doi.org/10.4230/LIPIcs.CSL.2026.44)
 - **Juggling Formal Methods and Security 2026** - [A Quadratic Lower Bound for Simulation](https://doi.org/10.1007/978-3-032-20684-8_6)\
   With Jan Friso Groote
-- **IPEC 2025** - [Uniformity Within Parameterized Circuit Classes] (https://doi.org/10.4230/LIPIcs.IPEC.2025.27)\
+- **IPEC 2025** - [Uniformity Within Parameterized Circuit Classes](https://doi.org/10.4230/LIPIcs.IPEC.2025.27)\
   With Steef Hegeman and Alfons Laarman
 - **ICTAC 2024 -- invited paper** - [Disentangling the Gap Between Quantum and #SAT](https://doi.org/10.1007/978-3-031-77019-7_2)\
    With Jingyi Mei and Alfons Laarman
