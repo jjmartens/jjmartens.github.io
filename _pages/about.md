@@ -15,11 +15,16 @@ Before that I was a PhD-student in the [Formal System Analysis (fsa)](https://fs
 In September 2024 I succesfully defended my thesis titled : "The Complexity of Bisimilarity by Partition Refinement".
 
 # Preprints
-- [A Quadratic Lower Bound for Simulation](https://arxiv.org/abs/2411.14067)\
-  With Jan Friso Groote
 - [Deciding minimal distinguishing DFAs is NP-complete](https://arxiv.org/abs/2306.03533)
 
 # Conference Contributions
+- **TACAS 2026** - [Faster Signature Refinement for Branching Bisimilarity Minimization](https://doi.org/10.1007/978-3-032-22752-2_23)\
+  With Maurice Laveaux
+- **CSL 2026** - [Minimal DFAs Witnessing Language Inequivalence](https://doi.org/10.4230/LIPIcs.CSL.2026.44)
+- **Juggling Formal Methods and Security 2026** - [A Quadratic Lower Bound for Simulation](https://doi.org/10.1007/978-3-032-20684-8_6)\
+  With Jan Friso Groote
+- **IPEC 2025** - [Uniformity Within Parameterized Circuit Classes] (https://doi.org/10.4230/LIPIcs.IPEC.2025.27)\
+  With Steef Hegeman and Alfons Laarman
 - **ICTAC 2024 -- invited paper** - [Disentangling the Gap Between Quantum and #SAT](https://doi.org/10.1007/978-3-031-77019-7_2)\
    With Jingyi Mei and Alfons Laarman
 - **GandALF 2024** - [An Evaluation of Massively Parallel Algorithms for DFA Minimization](https://doi.org/10.4204/EPTCS.409.13)\
