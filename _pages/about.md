@@ -16,6 +16,8 @@ In September 2024 I succesfully defended my thesis titled : "The Complexity of B
 
 # Preprints
 - [Deciding minimal distinguishing DFAs is NP-complete](https://arxiv.org/abs/2306.03533)
+- [Evaluating Massively Parallel Algorithms for DFA Minimisation, Equivalence Checking and Inclusion Checking](https://arxiv.org/abs/2508.20735)\
+  With Jan Heemstra and Anton Wijs
 
 # Conference Contributions
 - **TACAS 2026** - [Faster Signature Refinement for Branching Bisimilarity Minimization](https://doi.org/10.1007/978-3-032-22752-2_23)\
