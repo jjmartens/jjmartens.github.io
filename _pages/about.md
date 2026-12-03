@@ -15,7 +15,6 @@ Before that I was a PhD-student in the [Formal System Analysis (fsa)](https://fs
 In September 2024 I succesfully defended my thesis titled : "The Complexity of Bisimilarity by Partition Refinement".
 
 # Preprints
-- [Deciding minimal distinguishing DFAs is NP-complete](https://arxiv.org/abs/2306.03533)
 - [Evaluating Massively Parallel Algorithms for DFA Minimisation, Equivalence Checking and Inclusion Checking](https://arxiv.org/abs/2508.20735)\
   With Jan Heemstra and Anton Wijs
 
